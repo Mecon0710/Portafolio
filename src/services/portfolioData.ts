@@ -75,6 +75,21 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    id: 'colivri-digital-twin',
+    title: 'Colivri Digital Twin',
+    category: 'XR · Degree Project',
+    tags: ['Unity', 'C#', 'Vive Pro Eye', 'AR/VR/XR', 'Human-Robot Interfaces'],
+    year: '2023',
+    description: {
+      en: 'Degree project with the Imagine research group at Universidad de los Andes: a Unity digital replica of the Colivri laboratory for experiments with VR, AR, simulators and human-robot interfaces, built in a team of nine.',
+      es: 'Proyecto de grado con el grupo de investigación Imagine de la Universidad de los Andes: una réplica digital en Unity del laboratorio Colivri para experimentar con VR, AR, simuladores e interfaces humano-robot, construida en un equipo de nueve.',
+    },
+    status: 'completed',
+    color: '#5fc4c0',
+    image: '/ColivriDigitalTwin.jpeg',
+    featured: false,
+  },
+  {
     id: 'mercadolibre',
     title: 'Mercado Libre — Systems Reliability',
     category: 'Backend · Infrastructure',
@@ -183,6 +198,16 @@ export const experience: Experience[] = [
       es: 'Construyó un sistema VR en Meta Quest Pro para apoyar el reconocimiento de emociones en niños con autismo: un avatar en primera persona que imita los gestos del usuario y refleja sus emociones mediante reconocimiento de expresiones faciales en tiempo real (pipeline cámara-servidor), además de salas multijugador con Photon Fusion 2. Kelowna, Canadá.',
     },
     tags: ['Unity', 'C#', 'Meta Quest Pro', 'Emotion Recognition', 'Autism', 'Gesture Tracking', 'Photon Fusion 2'],
+  },
+  {
+    company: 'Universidad de los Andes · Imagine research group',
+    role: 'Degree Project — Colivri Digital Twin',
+    period: 'Aug 2023 – Dec 2023',
+    description: {
+      en: 'Co-developed, in a team of nine, a Unity digital replica of the Colivri laboratory for experiments with VR, AR, simulators and human-robot interfaces.',
+      es: 'Co-desarrolló, en un equipo de nueve, una réplica digital en Unity del laboratorio Colivri para experimentar con VR, AR, simuladores e interfaces humano-robot.',
+    },
+    tags: ['Unity', 'C#', 'Vive Pro Eye', 'AR/VR/XR', 'Digital Twin', 'Human-Robot Interfaces'],
   },
   {
     company: 'Universidad de los Andes',
