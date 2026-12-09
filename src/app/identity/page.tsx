@@ -64,8 +64,9 @@ export default function IdentityPage() {
                 <p className={`t-body-lg ${styles.bio}`}>{t('id.bio2')}</p>
                 <div className={styles.heroCtas}>
                   <div className={styles.dossierBtns}>
-                    <a href="/Resume UX Developer.pdf" className="btn btn-solid" id="dl-cv-full" target="_blank" rel="noopener noreferrer">{t('id.dossier.en')}</a>
-                    <a href="/Hoja de Vida UX Developer.pdf" className="btn btn-solid" id="dl-cv-es" target="_blank" rel="noopener noreferrer">{t('id.dossier.es')}</a>
+                    <a href="/CV-Research-Melissa-Contreras.pdf" className="btn btn-solid" id="dl-cv-research" target="_blank" rel="noopener noreferrer">{t('id.dossier.research')}</a>
+                    <a href="/Resume-Melissa-Contreras.pdf" className="btn btn-solid" id="dl-cv-full" target="_blank" rel="noopener noreferrer">{t('id.dossier.en')}</a>
+                    <a href="/Hoja-de-Vida-Melissa-Contreras.pdf" className="btn btn-solid" id="dl-cv-es" target="_blank" rel="noopener noreferrer">{t('id.dossier.es')}</a>
                   </div>
                   <a href="https://www.linkedin.com/in/melissa-lizeth-contreras-rojas/" className="btn btn-outline" id="linkedin-profile" target="_blank" rel="noopener noreferrer">
                     {t('id.linkedin')}

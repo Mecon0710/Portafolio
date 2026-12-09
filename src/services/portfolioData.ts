@@ -187,7 +187,7 @@ export const experience: Experience[] = [
   {
     company: 'Universidad de los Andes',
     role: 'Undergraduate Researcher — advised by Prof. Pablo Figueroa',
-    period: '2023',
+    period: 'Jan 2023 – Jun 2023',
     description: {
       en: 'Developed Thakira, a VR tool for Meta Quest 2 in which an animated character administers the three-word recall test (R3P) by voice, using Whisper, GPT-3.5 and text-to-speech, with distractors of increasing complexity. Designed a validation study with 50 participants. Lead-author publication in Springer Nature, presented at the 17th Colombian Computing Conference (17CCC).',
       es: 'Desarrolló Thakira, una herramienta VR para Meta Quest 2 en la que un personaje animado aplica por voz el test de recuerdo de tres palabras (R3P), usando Whisper, GPT-3.5 y texto a voz, con distractores de complejidad creciente. Diseñó un estudio de validación con 50 participantes. Publicación como primera autora en Springer Nature, presentada en la 17CCC.',

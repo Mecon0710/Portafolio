@@ -89,8 +89,9 @@ const dict: Record<Lang, Record<string, string>> = {
     'id.dossier.label': 'The Dossier',
     'id.dossier.title': 'Download CV Archive',
     'id.dossier.desc': 'Full curriculum vitae including research publications, project details, and references.',
-    'id.dossier.en': 'CV (English) ↓',
-    'id.dossier.es': 'CV (Español) ↓',
+    'id.dossier.research': 'Research CV ↓',
+    'id.dossier.en': 'Resume (English) ↓',
+    'id.dossier.es': 'Resume (Spanish) ↓',
 
     /* Research page */
     'research.label': 'Computational Inquiry',
@@ -214,8 +215,9 @@ const dict: Record<Lang, Record<string, string>> = {
     'id.dossier.label': 'El Dossier',
     'id.dossier.title': 'Descarga el Archivo CV',
     'id.dossier.desc': 'Currículum vitae completo con publicaciones, detalle de proyectos y referencias.',
-    'id.dossier.en': 'CV (English) ↓',
-    'id.dossier.es': 'CV (Español) ↓',
+    'id.dossier.research': 'CV de investigación ↓',
+    'id.dossier.en': 'Hoja de vida (inglés) ↓',
+    'id.dossier.es': 'Hoja de vida (español) ↓',
 
     /* Research page */
     'research.label': 'Investigación Computacional',
