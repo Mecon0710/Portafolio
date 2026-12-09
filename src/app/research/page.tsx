@@ -12,7 +12,7 @@ const AVATAR_SPECS = {
   en: {
     title: 'Interactive Avatar System',
     items: [
-      { label: 'Platform', value: 'Meta Quest 2 Pro' },
+      { label: 'Platform', value: 'Meta Quest 2' },
       { label: 'AI Engine', value: 'OpenAI API' },
       { label: 'Protocol', value: 'Three-Word Recall (R3P)' },
     ],

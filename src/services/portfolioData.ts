@@ -20,7 +20,7 @@ export const projects: Project[] = [
     title: 'Thakira — VR Cognitive Assessment System',
     category: 'XR Research · Springer Publication',
     tags: ['Unity', 'C#', 'Meta Quest 2', 'OpenAI', 'Virtual Reality', 'Cognitive Assessment', 'Interactive Avatar'],
-    year: '2024',
+    year: '2023',
     description: {
       en: 'Lead author of "Using Virtual Reality to Detect Memory Loss: An Exploratory Study" (Springer Nature, 17CCC). Thakira is a VR program for Meta Quest 2 set in a natural environment with flying invertebrates and an interactive character. It conducts the three-word recall test (R3P) through AI-simulated conversations powered by OpenAI, enabling early detection of verbal memory impairment.',
       es: 'Primera autora de "Using Virtual Reality to Detect Memory Loss: An Exploratory Study" (Springer Nature, 17CCC). Thakira es un programa VR para Meta Quest 2 ambientado en un entorno natural con animales invertebrados voladores y un personaje interactivo. Realiza el test de recuerdo de tres palabras (R3P) mediante conversaciones simuladas con IA de OpenAI, habilitando la detección temprana de deterioro de memoria verbal.',
@@ -135,8 +135,18 @@ export const skills: Skill[] = [
    ══════════════════════════════════════════ */
 export const experience: Experience[] = [
   {
+    company: 'Lummo',
+    role: 'AI Engineer',
+    period: 'Jan 2026 – Present',
+    description: {
+      en: 'Building the platform hospitals use to identify eligible patients for clinical trials, working across the stack. Integrating a large language model (Anthropic\'s Claude) into the core product, with patient data privacy and scalability as first-order constraints, and provisioning AWS infrastructure with Terraform.',
+      es: 'Construyo la plataforma que usan los hospitales para identificar pacientes elegibles para ensayos clínicos, trabajando en todo el stack. Integro un modelo de lenguaje (Claude de Anthropic) en el producto, con la privacidad de los datos de pacientes y la escalabilidad como restricciones principales, y aprovisiono infraestructura en AWS con Terraform.',
+    },
+    tags: ['Next.js', 'TypeScript', 'Firebase', 'LLMs', 'Claude API', 'AWS', 'Terraform', 'Healthcare'],
+  },
+  {
     company: 'TUL',
-    role: 'Full-Stack Developer',
+    role: 'Software Engineer',
     period: 'Aug 2025 – Dec 2025',
     description: {
       en: 'Developed features for web and mobile applications using Flutter (Dart) and Golang, improving performance and supporting scalable system growth. Contributed to code migrations and collaborated with product and design teams to deliver business-aligned solutions.',
@@ -146,7 +156,7 @@ export const experience: Experience[] = [
   },
   {
     company: 'UBITS',
-    role: 'Full-Stack Developer — VALU Platform',
+    role: 'Software Engineer — VALU Platform',
     period: 'Feb 2025 – Jun 2025',
     description: {
       en: 'Worked on the VALU platform, implementing new features and resolving production issues. Contributed to system stability and adaptation after acquisition, supporting continuous product evolution.',
@@ -165,14 +175,24 @@ export const experience: Experience[] = [
     tags: ['SQL Optimization', 'Java', 'DB Migration', 'Messaging Systems', 'Technical Documentation'],
   },
   {
-    company: 'Globalink Research Internship',
-    role: 'Research Intern — XR & Affective Computing',
+    company: 'Mitacs Globalink · University of British Columbia (Okanagan)',
+    role: 'Research Intern',
     period: 'May 2024 – Jul 2024',
     description: {
-      en: 'Developed Thakira — a VR program for Meta Quest 2 integrating OpenAI services to conduct the three-word recall test (R3P) through AI-simulated conversations. Research resulted in a lead-author publication in Springer Nature, presented at the 17th Colombian Computing Conference (17CCC).',
-      es: 'Desarrolló Thakira — un programa VR para Meta Quest 2 que integra servicios de OpenAI para realizar el test de recuerdo de tres palabras (R3P) mediante conversaciones simuladas con IA. La investigación resultó en una publicación como primera autora en Springer Nature, presentada en la 17CCC.',
+      en: 'Built a VR system on Meta Quest Pro to support emotion recognition in children with autism: a first-person avatar that mirrors the user\'s gestures and reflects their emotions through real-time facial expression recognition (camera-to-server pipeline), plus multiplayer rooms with Photon Fusion 2. Kelowna, Canada.',
+      es: 'Construyó un sistema VR en Meta Quest Pro para apoyar el reconocimiento de emociones en niños con autismo: un avatar en primera persona que imita los gestos del usuario y refleja sus emociones mediante reconocimiento de expresiones faciales en tiempo real (pipeline cámara-servidor), además de salas multijugador con Photon Fusion 2. Kelowna, Canadá.',
     },
-    tags: ['Meta Quest 2', 'OpenAI', 'Virtual Reality', 'Cognitive Assessment', 'Springer'],
+    tags: ['Unity', 'C#', 'Meta Quest Pro', 'Emotion Recognition', 'Autism', 'Gesture Tracking', 'Photon Fusion 2'],
+  },
+  {
+    company: 'Universidad de los Andes',
+    role: 'Undergraduate Researcher — advised by Prof. Pablo Figueroa',
+    period: '2023',
+    description: {
+      en: 'Developed Thakira, a VR tool for Meta Quest 2 in which an animated character administers the three-word recall test (R3P) by voice, using Whisper, GPT-3.5 and text-to-speech, with distractors of increasing complexity. Designed a validation study with 50 participants. Lead-author publication in Springer Nature, presented at the 17th Colombian Computing Conference (17CCC).',
+      es: 'Desarrolló Thakira, una herramienta VR para Meta Quest 2 en la que un personaje animado aplica por voz el test de recuerdo de tres palabras (R3P), usando Whisper, GPT-3.5 y texto a voz, con distractores de complejidad creciente. Diseñó un estudio de validación con 50 participantes. Publicación como primera autora en Springer Nature, presentada en la 17CCC.',
+    },
+    tags: ['Unity', 'C#', 'Meta Quest 2', 'OpenAI', 'Virtual Reality', 'Cognitive Assessment', 'Springer'],
   },
   {
     company: 'Universidad de los Andes',
@@ -224,10 +244,10 @@ export const researchTopics = [
     status: 'Completed',
     statusColor: 'amber' as const,
     abstract: {
-      en: 'Development of a real-time emotion recognition pipeline integrated into an immersive VR environment. The system processes AI-generated conversational signals and generates avatar responses enabling closed-loop affective feedback for early cognitive assessment.',
-      es: 'Desarrollo de una pipeline de reconocimiento emocional en tiempo real integrada en un entorno VR inmersivo. El sistema procesa señales conversacionales generadas por IA y genera respuestas de avatar habilitando retroalimentación afectiva de bucle cerrado para evaluación cognitiva temprana.',
+      en: 'Mitacs Globalink internship (2024): a real-time facial expression recognition pipeline integrated into a multiplayer VR environment, where avatars reflect the user\'s emotional state.',
+      es: 'Pasantía Mitacs Globalink (2024): un pipeline de reconocimiento de expresiones faciales en tiempo real integrado en un entorno VR multijugador, donde los avatares reflejan el estado emocional del usuario.',
     },
-    tags: ['Meta Quest 2', 'OpenAI', 'Emotion Recognition', 'Real-time Systems', 'Avatar Interaction', 'Thakira'],
+    tags: ['Meta Quest Pro', 'Unity', 'Emotion Recognition', 'Real-time Systems', 'Avatar Interaction', 'Photon Fusion 2'],
     progress: 100,
   },
   {
@@ -254,6 +274,7 @@ export const techStack = [
   'React', 'Next.js', 'TypeScript', 'Flutter', 'Dart',
   'Golang', 'Node.js', 'Python', 'Java', 'C#',
   'PostgreSQL', 'Firebase', 'MongoDB', 'Docker',
-  'WebXR', 'Meta Quest Pro', 'Computer Vision',
+  'Unity', 'Meta Quest', 'Computer Vision',
+  'LLMs', 'Claude API', 'OpenAI API', 'AWS', 'Terraform',
   'REST APIs', 'CI/CD', 'Agile', 'Springer Published',
 ]

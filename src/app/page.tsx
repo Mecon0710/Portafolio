@@ -143,7 +143,7 @@ export default function HomePage() {
                 <h2 className={`t-h3 ${styles.heroCardTitle}`}>{t('hero.card.title')}</h2>
                 <p className="t-body">{t('hero.card.desc')}</p>
                 <div className={styles.heroCardTags}>
-                  {['Meta Quest Pro', 'WebXR', 'Springer', 'HCI'].map(tag => (
+                  {['Unity', 'Meta Quest 2', 'Springer', 'HCI'].map(tag => (
                     <span key={tag} className={styles.heroCardTag}>{tag}</span>
                   ))}
                 </div>

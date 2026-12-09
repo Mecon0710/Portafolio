@@ -28,7 +28,7 @@ const dict: Record<Lang, Record<string, string>> = {
     'hero.title1': 'Engineering',
     'hero.title2': 'Intuitive',
     'hero.words': 'Interfaces.,Architectures.,Experiences.,Systems.',
-    'hero.subtitle': 'Software Engineer with experience in frontend and full-stack development. Focused on scalable systems, performance, and reliable software delivery. Interested in interactive systems, XR, and human-centered technology — published author in Springer Nature.',
+    'hero.subtitle': 'AI and Software Engineer building clinical-trial software for hospitals. Experienced in full-stack development and scalable systems. Interested in XR, neurotechnology, and human-centered technology for health — published author in Springer Nature.',
     'hero.cta.work': 'View Selected Works',
     'hero.cta.connect': 'Get in Touch',
     'hero.card.label': 'Featured Research Node',
@@ -37,8 +37,8 @@ const dict: Record<Lang, Record<string, string>> = {
     'hero.card.btn': 'Explore Research →',
 
     /* Stats */
-    'stat.0.n': '1.5', 'stat.0.l': 'Years of Experience',
-    'stat.1.n': '4', 'stat.1.l': 'Companies & Labs',
+    'stat.0.n': '2+', 'stat.0.l': 'Years of Experience',
+    'stat.1.n': '6', 'stat.1.l': 'Companies & Labs',
     'stat.2.n': '1', 'stat.2.l': 'Springer Nature Publication',
     'stat.3.n': 'B2', 'stat.3.l': 'English Level',
 
@@ -72,9 +72,9 @@ const dict: Record<Lang, Record<string, string>> = {
 
     /* Identity page */
     'id.label': 'Identity & Practice',
-    'id.role': 'Software Engineer · Frontend & Full Stack · XR Researcher · Springer Author',
+    'id.role': 'AI Engineer · Full Stack · XR Researcher · Springer Author',
     'id.bio1': 'Software Engineer graduated from Systems and Computing Engineering at Universidad de los Andes (2020–2024). My experience spans frontend and full-stack development, scalable systems, and interactive technologies, with a growing interest in XR and human-centered digital experiences.',
-    'id.bio2': 'I have worked in high-impact environments such as Mercado Libre, TUL, and UBITS, contributing to scalable applications, migrations, SQL optimization, production support, and full-stack feature development. I also conducted virtual reality research using Meta Quest Pro published in Springer Nature and served as a Teaching Assistant at Universidad de los Andes.',
+    'id.bio2': 'I currently work as an AI Engineer at Lummo, building clinical-trial software for hospitals, after roles at Mercado Libre, UBITS, and TUL. I developed Thakira, a VR tool for verbal memory screening on Meta Quest 2, published in Springer Nature; built an emotion-aware VR system during a Mitacs Globalink internship at UBC; and served as a Teaching Assistant at Universidad de los Andes.',
     'id.cv': 'Download CV ↓',
     'id.linkedin': 'LinkedIn ↗',
     'id.location': 'Colombia 🇨🇴',
@@ -153,7 +153,7 @@ const dict: Record<Lang, Record<string, string>> = {
     'hero.title1': 'Construyendo',
     'hero.title2': 'Interfaces',
     'hero.words': 'Intuitivas.,Escalables.,Memorables.,del Futuro.',
-    'hero.subtitle': 'Ingeniera de Software con experiencia en desarrollo full stack. Enfocada en sistemas escalables, rendimiento y entrega confiable de software. Interesada en sistemas interactivos, XR y tecnología centrada en las personas — autora publicada en Springer Nature.',
+    'hero.subtitle': 'Ingeniera de IA y Software construyendo software de ensayos clínicos para hospitales. Con experiencia en desarrollo full stack y sistemas escalables. Interesada en XR, neurotecnología y tecnología centrada en las personas para la salud — autora publicada en Springer Nature.',
     'hero.cta.work': 'Ver Trabajos',
     'hero.cta.connect': 'Contactar',
     'hero.card.label': 'Nodo de Investigación',
@@ -162,8 +162,8 @@ const dict: Record<Lang, Record<string, string>> = {
     'hero.card.btn': 'Explorar Investigación →',
 
     /* Stats */
-    'stat.0.n': '1.5', 'stat.0.l': 'Años de Experiencia',
-    'stat.1.n': '4', 'stat.1.l': 'Empresas & Laboratorios',
+    'stat.0.n': '2+', 'stat.0.l': 'Años de Experiencia',
+    'stat.1.n': '6', 'stat.1.l': 'Empresas & Laboratorios',
     'stat.2.n': '1', 'stat.2.l': 'Publicación en Springer Nature',
     'stat.3.n': 'B2', 'stat.3.l': 'Nivel de Inglés',
 
@@ -197,9 +197,9 @@ const dict: Record<Lang, Record<string, string>> = {
 
     /* Identity page */
     'id.label': 'Identidad & Práctica',
-    'id.role': 'Ingeniera de Software · Frontend & Full Stack · Investigadora XR · Autora Springer',
+    'id.role': 'Ingeniera de IA · Full Stack · Investigadora XR · Autora Springer',
     'id.bio1': 'Ingeniera de Sistemas y Computación egresada de la Universidad de los Andes (2020–2024). Mi experiencia abarca desarrollo full stack, sistemas escalables y tecnologías interactivas, con un interés creciente en XR y experiencias digitales centradas en las personas.',
-    'id.bio2': 'He trabajado en entornos de alto impacto como Mercado Libre, TUL y UBITS, contribuyendo a aplicaciones escalables, migraciones, optimización SQL, soporte productivo y desarrollo full stack. También conduje una investigación en realidad virtual utilizando Meta Quest Pro publicada en Springer Nature y fui monitora en la Universidad de los Andes.',
+    'id.bio2': 'Actualmente trabajo como AI Engineer en Lummo, construyendo software de ensayos clínicos para hospitales, después de pasar por Mercado Libre, UBITS y TUL. Desarrollé Thakira, una herramienta VR para tamizaje de memoria verbal en Meta Quest 2, publicada en Springer Nature; construí un sistema VR con reconocimiento de emociones en una pasantía Mitacs Globalink en UBC; y fui monitora en la Universidad de los Andes.',
     'id.cv': 'Descargar CV ↓',
     'id.linkedin': 'LinkedIn ↗',
     'id.location': 'Colombia 🇨🇴',

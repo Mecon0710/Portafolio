@@ -5,12 +5,12 @@ import { LanguageProvider } from '@/contexts/LanguageContext'
 export const metadata: Metadata = {
   metadataBase: new URL('https://meli-portfolio.netlify.app'),
   title: 'Melissa Lizeth Contreras Rojas — Software Engineer & XR Researcher',
-  description: 'Software Engineer with experience in frontend and full-stack development. Published author in Springer Nature. Specialized in React, Flutter, Golang and Virtual Reality.',
+  description: 'AI and Software Engineer building clinical-trial software for hospitals. Published author in Springer Nature. Experienced in full-stack development, LLMs and Virtual Reality.',
   keywords: ['Software Engineer', 'Frontend Developer', 'Flutter', 'Golang', 'XR Research', 'HCI', 'Virtual Reality', 'Springer'],
   authors: [{ name: 'Melissa Lizeth Contreras Rojas' }],
   openGraph: {
     title: 'Melissa Lizeth Contreras Rojas — Software Engineer & XR Researcher',
-    description: 'Software Engineer with experience in frontend and full-stack development. Published author in Springer Nature. Specialized in React, Flutter, Golang and Virtual Reality.',
+    description: 'AI and Software Engineer building clinical-trial software for hospitals. Published author in Springer Nature. Experienced in full-stack development, LLMs and Virtual Reality.',
     type: 'website',
     url: 'https://meli-portfolio.netlify.app',
     images: [
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Melissa Lizeth Contreras Rojas — Software Engineer & XR Researcher',
-    description: 'Software Engineer with experience in frontend and full-stack development. Published author in Springer Nature. Specialized in React, Flutter, Golang and Virtual Reality.',
+    description: 'AI and Software Engineer building clinical-trial software for hospitals. Published author in Springer Nature. Experienced in full-stack development, LLMs and Virtual Reality.',
     images: ['https://meli-portfolio.netlify.app/og-image.png'],
   },
 }
